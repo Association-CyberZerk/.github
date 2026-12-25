@@ -4,7 +4,7 @@
 
 **A French non-profit that uses cybersecurity to raise awareness and support emotional health.**
 
-[Donate](https://ctf.cyberzerk.fr/r/don) · [LinkedIn](https://ctf.cyberzerk.fr/r/linkedin) · [Discord](https://ctf.cyberzerk.fr/r/discord)
+[Donate](https://www.helloasso.com/associations/cyberzerk/formulaires/2) · [LinkedIn](https://www.linkedin.com/company/146256111)
 
 </div>
 
