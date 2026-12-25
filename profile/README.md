@@ -23,7 +23,6 @@ step-by-step solutions for every challenge. Solved one differently? Open a pull 
 ### 🤝 Get involved
 
 - ⭐ Star the write-ups repository, it helps a small association get noticed
-- 🧡 Support us: [ctf.cyberzerk.fr/r/don](https://ctf.cyberzerk.fr/r/don)
-- 💬 Join the community on [Discord](https://ctf.cyberzerk.fr/r/discord)
+- 🧡 Support us: [Don](https://www.helloasso.com/associations/cyberzerk/formulaires/2)
 
 <sub>If you're going through a hard time: in France, the 3114 answers 24/7, free and confidential.</sub>
